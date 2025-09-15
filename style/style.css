@@ -152,7 +152,6 @@ section.about {
   display: flex;
   align-items: center;
   padding: 100px;
-  border: 1px solid red;
   gap: 40px;
   background: var(--bg-terciary);
 
